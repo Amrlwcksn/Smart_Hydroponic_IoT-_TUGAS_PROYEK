@@ -55,7 +55,7 @@ Wiring Diagram
 
 // ===== BLYNK CONFIG =====
 #define BLYNK_TEMPLATE_ID   "Template_ID_Anda"
-#define BLYNK_TEMPLATE_NAME "Nama_Template_Anda
+#define BLYNK_TEMPLATE_NAME "Nama_Template_Anda"
 #define BLYNK_AUTH_TOKEN    "Token_Anda"
 
 // ===== LIBRARY =====
