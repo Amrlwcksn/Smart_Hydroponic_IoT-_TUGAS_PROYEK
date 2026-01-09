@@ -1,21 +1,13 @@
-MIT License
+Lisensi MIT
 
-Copyright (c) 2026 Ahmad Amirul Wicaksono
+Hak Cipta (c) 2026 Ahmad Amirul Wicaksono
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+Dengan ini diberikan izin, tanpa biaya, kepada siapa pun yang mendapatkan salinan dari perangkat lunak ini dan dokumen terkait lainnya, untuk menggunakan perangkat lunak ini tanpa batasan, termasuk namun tidak terbatas pada hak untuk menggunakan, menyalin, memodifikasi, menggabungkan, menerbitkan, mendistribusikan, menyublisensikan, dan/atau menjual salinan perangkat lunak, dengan syarat-syarat berikut:
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+1. Kode ini bebas digunakan oleh siapa saja untuk keperluan eksperimen, pembelajaran, maupun pengembangan lebih lanjut.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+2. Khusus untuk rekan mahasiswa/teman seangkatan: Dilarang keras untuk meniru, menyalin, atau menggunakan kode ini secara langsung maupun tidak langsung sebagai bagian dari pemenuhan tugas proyek mata kuliah terkait selama periode pengumpulan tugas masih berlaku. Hal ini dilakukan semata-mata untuk mencegah tindakan plagiarisme pada karya saya.
+
+Pernyataan hak cipta di atas dan pernyataan izin ini harus disertakan dalam semua salinan atau bagian substansial dari Perangkat Lunak.
+
+PERANGKAT LUNAK INI DISEDIAKAN "APA ADANYA", TANPA JAMINAN APAPUN, BAIK TERSURAT MAUPUN TERSIRAT, TERMASUK NAMUN TIDAK TERBATAS PADA JAMINAN KELAYAKAN JUAL, KESESUAIAN UNTUK TUJUAN TERTENTU, DAN NON-PELANGGARAN. DALAM HAL APAPUN PENCIPTA ATAU PEMEGANG HAK CIPTA TIDAK BERTANGGUNG JAWAB ATAS KLAIM, KERUSAKAN ATAU KEWAJIBAN LAINNYA, BAIK DALAM TINDAKAN KONTRAK, PERBUATAN MELAWAN HUKUM ATAU LAINNYA, YANG MUNCUL DARI, DARI ATAU SEHUBUNGAN DENGAN PERANGKAT LUNAK ATAU PENGGUNAAN ATAU TRANSAKSI LAIN DALAM PERANGKAT LUNAK.

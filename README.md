@@ -103,4 +103,8 @@ Tambahkan widget Gauge atau Label untuk V0-V4, dan widget Button untuk V5.
 
 ## Lisensi
 
-Proyek ini dilisensikan di bawah **MIT License**. Lihat file `LICENSE` untuk detail lebih lanjut.
+Proyek ini dilisensikan di bawah **MIT License** dengan ketentuan tambahan:
+*   Bebas digunakan oleh siapa saja untuk eksperimen dan pengembangan.
+*   **Dilarang keras** bagi rekan mahasiswa seangkatan untuk meniru atau menyalin kode ini selama periode pengumpulan tugas masih berlaku demi menghindari plagiarisme.
+
+Lihat file `LICENSE` untuk detail teks lisensi selengkapnya.
